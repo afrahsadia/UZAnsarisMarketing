@@ -1,0 +1,11 @@
+{
+  "title": "UZ Ansari's Marketing",
+  "description": "Create professional portfolio websites effortlessly using custom logos and prompts to showcase your skills and work to potential clients or employers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
