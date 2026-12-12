@@ -8,7 +8,7 @@ import {
   Zap, Award, Eye, Layers, PieChart,
   ChevronLeft, ChevronRight, Play, Plus,
 } from "lucide-react";
-import logoImg from "../imports/458089116_122105097374494469_4797039805959080935_n.jpg";
+import logoImg from "../public/logo.png";
 
 /* ── helpers ──────────────────────────────────────────────────────────────── */
 
