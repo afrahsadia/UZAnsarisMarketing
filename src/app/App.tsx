@@ -8,7 +8,7 @@ import {
   Zap, Award, Eye, Layers, PieChart,
   ChevronLeft, ChevronRight, Play, Plus,
 } from "lucide-react";
-import logoImg from "../public/UZ Ansari Marketing official logo.jpeg";
+import logoImg from "../public/logo.jpeg";
 
 /* ── helpers ──────────────────────────────────────────────────────────────── */
 
